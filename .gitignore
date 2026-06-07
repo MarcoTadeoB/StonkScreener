@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime cache (ticker lists, float cache)
+.cache/
+
+# OS junk
+.DS_Store
+Thumbs.db
